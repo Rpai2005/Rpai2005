@@ -1,0 +1,50 @@
+/* Main page styling */
+body {
+  background: #ff1177;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 50px;
+  color: #f37d08;
+  text-shadow: 1px 1px #ffffff;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #ffffff;
+  font-size: 24px;
+  margin-top: 30px;
+}
+
+img {
+  border-radius: 10px;
+  margin: 20px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+p {
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+ol {
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+.about {
+  color: #ffffff;
+}
+
+.music {
+  color: #48ff00;
+}
